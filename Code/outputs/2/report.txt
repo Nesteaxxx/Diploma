@@ -1,0 +1,43 @@
+Folder 2 report
+
+Single-shot synthesis: multiscale illumination + local gamma + percentile piecewise remap
+Multi-exposure fusion: MTB + ECC alignment, motion-aware selector maps, multiplicative weights
+Multi-exposure inputs: 500, 2000, 4000, 8000, 32000
+Manual hue centers: 5.0, 172.0
+Adaptive hue enabled: yes
+
+reference
+  mean: 0.538585
+  sat_pct: 0.039903
+  dark_pct: 0.000000
+  edge_energy: 0.043881
+  entropy_proxy: 4.613852
+  p01: 0.018785
+  p10: 0.079741
+  p50: 0.588332
+  p90: 0.929607
+  p99: 0.999771
+
+single_shot_fused
+  mean: 0.571716
+  sat_pct: 0.023869
+  dark_pct: 0.000000
+  edge_energy: 0.046399
+  entropy_proxy: 4.531595
+  p01: 0.010584
+  p10: 0.047044
+  p50: 0.720209
+  p90: 0.957046
+  p99: 0.999919
+
+multi_exposure_fused
+  mean: 0.260948
+  sat_pct: 0.000002
+  dark_pct: 0.000000
+  edge_energy: 0.017763
+  entropy_proxy: 3.895655
+  p01: 0.007102
+  p10: 0.032453
+  p50: 0.292067
+  p90: 0.419947
+  p99: 0.646472
